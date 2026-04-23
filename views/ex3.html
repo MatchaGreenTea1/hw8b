@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Articles</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="page">
+    <h1>New Articles</h1>
+    <form action="/articles" method="post">
+      <div>
+        <label for="title">Title</label><br>
+        <input id="title" name="title" type="text" required>
+      </div>
+      <div>
+        <label for="content">Content</label><br>
+        <textarea id="content" name="content" required></textarea>
+      </div>
+      <input type="submit" value="Add Article">
+    </form>
+
+    <section class="articles">
+      <h2>Current Articles</h2>
+      <div id="articleList"></div>
+    </section>
+
+    <p><a href="/">Back to Home</a></p>
+  </main>
+  <script src="/articles.js"></script>
+</body>
+</html>

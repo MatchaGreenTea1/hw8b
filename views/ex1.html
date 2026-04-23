@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Processing a Form</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="page">
+    <h1>Processing a Form</h1>
+    <form action="/ex1" method="post">
+      <div>
+        <label for="name">Name</label><br>
+        <input id="name" name="name" type="text" required>
+      </div>
+      <div>
+        <label for="email">Email</label><br>
+        <input id="email" name="email" type="email" required>
+      </div>
+      <input type="submit" value="Submit">
+    </form>
+    <p><a href="/">Back to Home</a></p>
+  </main>
+</body>
+</html>
